@@ -1,0 +1,31 @@
+Year,Food product,Production (tons),Continent
+2015,Wheat,730,Asia
+2016,Wheat,740,Asia
+2017,Wheat,755,Asia
+2018,Wheat,760,Asia
+2019,Wheat,770,Asia
+2020,Wheat,780,Asia
+2015,Rice,500,Asia
+2016,Rice,510,Asia
+2017,Rice,525,Asia
+2018,Rice,530,Asia
+2019,Rice,540,Asia
+2020,Rice,550,Asia
+2015,Corn,1000,North America
+2016,Corn,1020,North America
+2017,Corn,1035,North America
+2018,Corn,1040,North America
+2019,Corn,1060,North America
+2020,Corn,1080,North America
+2015,Potatoes,370,Europe
+2016,Potatoes,365,Europe
+2017,Potatoes,380,Europe
+2018,Potatoes,395,Europe
+2019,Potatoes,410,Europe
+2020,Potatoes,420,Europe
+2015,Soybeans,250,South America
+2016,Soybeans,260,South America
+2017,Soybeans,270,South America
+2018,Soybeans,280,South America
+2019,Soybeans,290,South America
+2020,Soybeans,295,South America
